@@ -1,0 +1,18 @@
+[package]
+name = "nebula-storage"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+nebula-common = { path = "../nebula-common" }
+nebula-kvstore = { path = "../nebula-kvstore" }
+nebula-codec = { path = "../nebula-codec" }
+tokio = { workspace = true }
+async-trait = { workspace = true }
+serde = { workspace = true }
+thiserror = { workspace = true }
+anyhow = { workspace = true }
+tracing = { workspace = true }
+parking_lot = { workspace = true }
+ tonic = { workspace = true }
+prost = { workspace = true }

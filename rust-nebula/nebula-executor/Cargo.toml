@@ -1,0 +1,15 @@
+[package]
+name = "nebula-executor"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+nebula-common = { path = "../nebula-common" }
+nebula-parser = { path = "../nebula-parser" }
+nebula-storage = { path = "../nebula-storage" }
+nebula-kvstore = { path = "../nebula-kvstore" }
+async-trait = { workspace = true }
+tokio = { workspace = true }
+serde = { workspace = true }
+thiserror = { workspace = true }
+tracing = { workspace = true }

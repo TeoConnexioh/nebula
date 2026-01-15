@@ -1,0 +1,19 @@
+[package]
+name = "nebula-graph"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+nebula-common = { path = "../nebula-common" }
+nebula-storage = { path = "../nebula-storage" }
+nebula-parser = { path = "../nebula-parser" }
+tokio = { workspace = true }
+async-trait = { workspace = true }
+serde = { workspace = true }
+serde_json = { workspace = true }
+thiserror = { workspace = true }
+anyhow = { workspace = true }
+tracing = { workspace = true }
+parking_lot = { workspace = true }
+tonic = { workspace = true }
+prost = { workspace = true }

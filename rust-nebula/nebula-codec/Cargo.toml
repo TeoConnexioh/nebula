@@ -1,0 +1,12 @@
+[package]
+name = "nebula-codec"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+nebula-common = { path = "../nebula-common" }
+serde = { workspace = true }
+bincode = { workspace = true }
+bytes = { workspace = true }
+thiserror = { workspace = true }
+tracing = { workspace = true }

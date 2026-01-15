@@ -1,0 +1,18 @@
+[package]
+name = "nebula-parser"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+nebula-common = { path = "../nebula-common" }
+serde = { workspace = true }
+serde_json = { workspace = true }
+thiserror = { workspace = true }
+anyhow = { workspace = true }
+tracing = { workspace = true }
+
+# SQL parsing
+sqlparser = "0.50"
+
+# Lexing/Yacc alternative
+logos = "0.14"
